@@ -4,16 +4,9 @@ Programming Homework (Templates)
 
 Replace this line with your name. 
 
-
-Here’s a clean and polished version of your installation guide with:
-
-* Consistent formatting (headings, indentation)
-* Numbered steps
-* Clear separation of alternatives
-* Minor spelling and grammar fixes
-* Inline code formatting
-
 ---
+
+
 
 # Installation
 
@@ -66,6 +59,13 @@ python setupcheck.py
 
 ---
 
+## Managing Dependencies
+
+If you want to add more Python packages, simply add them to `requirements.txt`, then call `pip install -r requirements.txt` again.
+
+If you're comfortable with modern Python packaging, you can optionally switch to using a `pyproject.toml` instead.
+
+
 # Activation
 
 You only need to perform the installation once. However, **every time you sit down to work on the project**, you need to activate your Python environment.
@@ -99,11 +99,6 @@ python setupcheck.py
 
 ---
 
-# Managing Dependencies
-
-If you want to add more Python packages, simply add them to `requirements.txt`.
-
-If you're comfortable with modern Python packaging, you can optionally switch to using a `pyproject.toml` instead.
 
 
 # Homework
