@@ -1,0 +1,9 @@
+dspy>=2.6.27
+duckdb>=1.3.1
+httpx>=0.28.1
+msgspec>=0.19.0
+pydantic>=2.11.0
+aiolimiter>=1.2.0
+nltk
+ddgs
+tabulate
