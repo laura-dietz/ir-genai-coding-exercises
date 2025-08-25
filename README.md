@@ -108,4 +108,23 @@ Please see the `README.md` file in the respective homework folders.
 * `./prog1`: Simple Retrieval System
 
 
-Necessary datasets are in the folder `./data/`
+# Recommended Repository Layout
+
+```
+irg-course/
+├─ irg-env/ or .venv/           # python env
+├─ requirements.txt
+├─ setupcheck.py 
+├─ .gitignore                   # File patterns to not commit
+├─ .env                         # API keys (not committed): OPENAI_API_KEY=...
+├─ src/
+│  └─ mylib/                    # build up a library you reuse across assignments
+│     ├─ __init__.py
+│     ├─ request.py             # JSON helpers for request objects
+│     └─ document.py            # JSON helpers for document objects
+├─ data/                        # datasets the homeworks need
+└─ prog1/                       # homework launchers (bash/python)
+   ├─ README.md                 # Homework instruction
+   ├─ run.py                    # Python main class 
+   └─ run.sh                    # Bash script to launch the main class
+```
