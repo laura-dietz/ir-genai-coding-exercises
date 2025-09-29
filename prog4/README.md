@@ -25,9 +25,10 @@ Choose one of the following:
 2. [Pyserini](https://github.com/castorini/pyserini)  (python with java, recommended, widely used)
 3. [Anserini](https://github.com/castorini/anserini) (java, install via maven)
 4. [Lucene](https://lucene.apache.org/) (java, widely used)
-5. [PyLucene](https://lucene.apache.org/pylucene/) (python wrapper around Lucene)
-6. [Weaviate](https://docs.weaviate.io/weaviate/quickstart/local)  (python client plus docker, serious search engine)
-7. [Vespa](https://docs.vespa.ai/en/vespa-quick-start.html) (python client plus docker, serious search engine for vector-based search)
+5. [PyTerrier](https://github.com/terrier-org/pyterrier)  (python wrapper aroud java-based Terrier, colab notebooks available, active development)
+6. [PyLucene](https://lucene.apache.org/pylucene/) (python wrapper around java-based Lucene)
+7. [Weaviate](https://docs.weaviate.io/weaviate/quickstart/local)  (python client plus docker, serious search engine for high loads)
+8. [Vespa](https://docs.vespa.ai/en/vespa-quick-start.html) (python client plus docker, serious search engine for vector-based search)
 
 
 If previously you used `uv pip install` , then I recommend you continue to prepend `uv` in front of all `pip install` instructions.
@@ -112,4 +113,6 @@ Here some suggestions:
 * Experiment with different indexing settings, such as tokenization parameters.
 
 * Try retrieving with other fields in the requests, such as `background` or `problem_statement`.
+
+* Try indexing a larger collection and run all requests. Example Dataset from TREC RAG  available here: <https://pages.nist.gov/trec-browser/trec33/rag/data/> 
 
