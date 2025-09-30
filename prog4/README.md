@@ -82,7 +82,7 @@ Example:
 myquery  0  doc1234  1 
 ```
 
-Output the top 1000 documents from Task 3 in the trec run file format.
+Output the top 100 documents from Task 3 in the trec run file format.
 
 
 # Task 5. Evaluate Retrieval Quality with TREC Eval
