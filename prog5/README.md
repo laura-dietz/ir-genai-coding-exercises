@@ -1,4 +1,4 @@
-# Prog 5: Evaluation Metrics, Significance, and LLM-as-a-Judge
+# Prog 5: Experimental Evaluation and LLM-as-a-Judge
 
 In this assignment you will be implementing an evaluation setup from scratch, to evaluate your results from the previous assignment.
 You will also compute significance test results, and will develop an alternative qrels file from an LLM-as-a-Judge. 
