@@ -223,6 +223,8 @@ Next create a plot, where the y-axis represents an evaluation measure, and diffe
 
 Note that different methods have different error bar sizes (0.3 vs 0.2). Recent versions of google sheets does not support custom errors bars, but you can use Excel via SharePoint or Gnumeric.
 
+Please see `plot_example.py` for an example how to produce plots with `matplotlib` (an alternative is `pandas`).
+
 
 ![](example_plot.png)
 
