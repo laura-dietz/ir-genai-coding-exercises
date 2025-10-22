@@ -25,7 +25,7 @@ Choose one of the following:
 2. [Pyserini](https://github.com/castorini/pyserini)  (python with java, recommended, widely used)
 3. [Anserini](https://github.com/castorini/anserini) (java, install via maven)
 4. [Lucene](https://lucene.apache.org/) (java, widely used)
-5. [PyTerrier](https://github.com/terrier-org/pyterrier)  (python wrapper aroud java-based Terrier, colab notebooks available, active development)
+5. [PyTerrier](https://github.com/terrier-org/pyterrier)  (python wrapper around java-based Terrier, colab notebooks available, active development)
 6. [PyLucene](https://lucene.apache.org/pylucene/) (python wrapper around java-based Lucene)
 7. [Weaviate](https://docs.weaviate.io/weaviate/quickstart/local)  (python client plus docker, serious search engine for high loads)
 8. [Vespa](https://docs.vespa.ai/en/vespa-quick-start.html) (python client plus docker, serious search engine for vector-based search)
@@ -89,7 +89,7 @@ Output the top 100 documents from Task 3 in the trec run file format.
 
 Download and install the evaluation tool `trec_eval`. It is recommended to check out the latest release from <https://github.com/usnistgov/trec_eval/tree/version-10.0-rc2> then call `make` in the directory. You can directly use the compiled binary `./trec-eval`. For usage information call `./trec-eval -h`
 
-Using the run file produced in Task 4, and the qrel file provided in in `./data/neuclir3.qrel`, employ `trec_eval` to print evaluation measures for your BM25 ranking.
+Using the run file produced in Task 4, and the qrel file provided in `./data/neuclir3.qrel`, employ `trec_eval` to print evaluation measures for your BM25 ranking.
 
 The tool output contains both a set of quality scores for each query/request as well as an average across all queries (under `all`).
 
